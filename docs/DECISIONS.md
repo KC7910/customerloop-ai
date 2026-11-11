@@ -28,6 +28,13 @@ This file records decisions made by the founders during product discovery and de
 **Not decided:** Exact roles, what each role can see, individual permissions, feature ownership, dashboard content, and ability to customize views. Previous example table was illustrative and is not a locked requirement.
 **Work sequencing:** Define roles, core responsibilities and visibility/permission needs at product-specification level in Stage 1. Define security enforcement during the security architecture stage and detailed screens/navigation in UX design. Do not conflate screen visibility with authorization: sensitive data must be protected by backend permissions.
 
+## D-004 — Whole-customer-lifecycle intelligence
+**Status:** Agreed principle (11 November 2026); specific features and permissions to be scoped later.
+**Decision:** CustomerLoop's full product vision spans prospect discovery, lead generation, active sales/BD, existing-customer success and retention, renewals, expansion/upsell/cross-sell, lost opportunities, churn and potential re-engagement.
+**Core concept:** Signals from any customer-lifecycle stage may inform insights and recommendations in other functions, including sales, retention, marketing, and broader business/competitive intelligence. Retention and renewal conversations are explicitly included as potential inputs to churn-risk analysis and marketing campaign/positioning recommendations.
+**Important safeguards:** Differentiate anecdotal/emerging signals from robust trends or validated predictions. Churn prediction requires timestamped inputs and observed historical outcomes, with no future-data leakage. Respect consent, contractual restrictions, purpose limitation, and role-specific information access. Assess selection bias/representativeness before generalizing retention observations to the wider market.
+**Not decided:** Data sources, specific AI models, churn scoring design, automation level, features for the first MVP, or which roles see each insight.
+
 ## Stage status
 - Stage 1 (full product specification): In progress.
 - MVP feature selection: Not yet finalized. Do not treat the complete long-term vision as an MVP requirement.
