@@ -15,12 +15,15 @@ This file records decisions made by the founders during product discovery and de
 **Caveats:** PWA installation, offline/background capabilities and OS integration vary by browser/device. Backend and data controls, not the PWA label, determine overall data security.
 
 ## D-002 — Product role in customer software ecosystem
-**Status:** Agreed (full-product direction, 11 November 2026)
-**Decision:** CustomerLoop is an AI intelligence and optimization layer connecting existing marketing, CRM, communication, and sales/business-development tools rather than replacing them with an all-in-one CRM or ad platform.
-**In scope conceptually:** Bring together customer interactions, acquisition context and outcomes; analyze patterns and comparable cohorts; recommend improvements to marketing and sales work; track results; where appropriate, support actions via connected tools.
-**Not in scope as core product strategy:** Rebuilding a comprehensive CRM, email client, or advertising platform.
-**Critical challenge:** Third-party integrations are not automatically easier or cheaper than in-app features. APIs, permissions, platform limitations, data linkage, syncing, rate limits, privacy and changing third-party requirements can dominate MVP complexity.
-**Open decision:** Which *specific* integrations, if any, must be live in the first MVP; whether approved CSV/CRM exports are acceptable for the initial working pilot. No commitment to integrate every platform at launch.
+**Status:** OPEN — prior Option B preference explicitly withdrawn for further evaluation on 11 November 2026.
+**Options under review:**
+- **A — Integrated all-in-one suite:** CustomerLoop replaces meaningful portions of CRM, communications, marketing, and sales workflows; may still need to integrate external infrastructure such as email and ad networks.
+- **B — Intelligence and optimization layer:** CustomerLoop works alongside existing tools and uses their data and interfaces.
+- **C — Hybrid / progressive ownership:** CustomerLoop connects to existing systems initially but owns selected high-value workflows and native records over time, without necessarily replacing Gmail, Teams, or ad platforms.
+**Known value proposition:** Connect marketing, sales, and business development data and outcomes to generate actionable insights, cohort-based guidance, and improvements; exact implementation scope remains undecided.
+**Why reopened:** Although integrations can be complex, switching costs and resistance to replacing established tools may be even more important. Evaluate customer adoption/switching incentives, API constraints, time to market, pricing power, support and hosting costs, gross margins, security, and longer-term defensibility.
+**Not decided:** Whether any existing systems must be replaced; which categories may be native; number of supported integrations for first MVP; integration-first vs suite vs hybrid; commercial model and product economics.
+**Policy:** Do not lock an approach or instruct Codex to implement one until the founders explicitly choose it.
 
 ## Stage status
 - Stage 1 (full product specification): In progress.
