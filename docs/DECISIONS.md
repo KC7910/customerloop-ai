@@ -22,6 +22,12 @@ This file records decisions made by the founders during product discovery and de
 **Not decided:** Specific vendors or APIs; which specialized tools to replace; what functionality CustomerLoop must own; first-MVP integration count; exact commercial model or pricing.
 **Policy:** Do not begin building connectors or replacing tools without an explicit later scope decision. No assumption that integration is automatically easy or that native development improves margins.
 
+## D-003 — Role-oriented application experience
+**Status:** Broad principle agreed; roles, visibility, privileges and content of each interface remain open.
+**Decision:** CustomerLoop will be one application with distinct, role-oriented experiences rather than a single identical screen for all users. This should preserve shared cross-functional intelligence.
+**Not decided:** Exact roles, what each role can see, individual permissions, feature ownership, dashboard content, and ability to customize views. Previous example table was illustrative and is not a locked requirement.
+**Work sequencing:** Define roles, core responsibilities and visibility/permission needs at product-specification level in Stage 1. Define security enforcement during the security architecture stage and detailed screens/navigation in UX design. Do not conflate screen visibility with authorization: sensitive data must be protected by backend permissions.
+
 ## Stage status
 - Stage 1 (full product specification): In progress.
 - MVP feature selection: Not yet finalized. Do not treat the complete long-term vision as an MVP requirement.
