@@ -15,15 +15,12 @@ This file records decisions made by the founders during product discovery and de
 **Caveats:** PWA installation, offline/background capabilities and OS integration vary by browser/device. Backend and data controls, not the PWA label, determine overall data security.
 
 ## D-002 — Product role in customer software ecosystem
-**Status:** OPEN — prior Option B preference explicitly withdrawn for further evaluation on 11 November 2026.
-**Options under review:**
-- **A — Integrated all-in-one suite:** CustomerLoop replaces meaningful portions of CRM, communications, marketing, and sales workflows; may still need to integrate external infrastructure such as email and ad networks.
-- **B — Intelligence and optimization layer:** CustomerLoop works alongside existing tools and uses their data and interfaces.
-- **C — Hybrid / progressive ownership:** CustomerLoop connects to existing systems initially but owns selected high-value workflows and native records over time, without necessarily replacing Gmail, Teams, or ad platforms.
-**Known value proposition:** Connect marketing, sales, and business development data and outcomes to generate actionable insights, cohort-based guidance, and improvements; exact implementation scope remains undecided.
-**Why reopened:** Although integrations can be complex, switching costs and resistance to replacing established tools may be even more important. Evaluate customer adoption/switching incentives, API constraints, time to market, pricing power, support and hosting costs, gross margins, security, and longer-term defensibility.
-**Not decided:** Whether any existing systems must be replaced; which categories may be native; number of supported integrations for first MVP; integration-first vs suite vs hybrid; commercial model and product economics.
-**Policy:** Do not lock an approach or instruct Codex to implement one until the founders explicitly choose it.
+**Status:** Broad principle agreed; precise feature boundaries and integrations remain open (11 November 2026).
+**Agreed direction:** CustomerLoop is an integration-friendly AI intelligence and optimization application for marketing, sales and business development. Prefer connecting to established tools that customers already rely on (e.g., email, meetings, CRM, advertising platforms) rather than asking customers to abandon those tools. Where CustomerLoop can create unique value, consider building native workflows inside the application, potentially replacing certain specialized tools.
+**Important refinement:** The decision to integrate versus build must be made *per capability*, not simply by whether an existing vendor is large or small. Niche tools may have deep expertise, customer loyalty, or costly-to-reproduce functions. Conversely, building native functionality can be warranted even where established vendors offer overlapping features if CustomerLoop's distinctive workflow requires it.
+**Evaluation criteria for each capability:** customer value/differentiation; switching friction; API/data rights and limitations; development and ongoing maintenance cost; security/privacy implications; reliability; unit economics; MVP feasibility.
+**Not decided:** Specific vendors or APIs; which specialized tools to replace; what functionality CustomerLoop must own; first-MVP integration count; exact commercial model or pricing.
+**Policy:** Do not begin building connectors or replacing tools without an explicit later scope decision. No assumption that integration is automatically easy or that native development improves margins.
 
 ## Stage status
 - Stage 1 (full product specification): In progress.
