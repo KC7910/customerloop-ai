@@ -35,6 +35,14 @@ This file records decisions made by the founders during product discovery and de
 **Important safeguards:** Differentiate anecdotal/emerging signals from robust trends or validated predictions. Churn prediction requires timestamped inputs and observed historical outcomes, with no future-data leakage. Respect consent, contractual restrictions, purpose limitation, and role-specific information access. Assess selection bias/representativeness before generalizing retention observations to the wider market.
 **Not decided:** Data sources, specific AI models, churn scoring design, automation level, features for the first MVP, or which roles see each insight.
 
+## D-005 — Data collection: integrated automatic capture plus manual contributions
+**Status:** Agreed product principle; specific sources/permissions/MVP scope open.
+**Decision:** CustomerLoop should automatically obtain relevant, authorized customer and commercial information from connected systems wherever feasible, minimizing routine employee data-entry. Users must also be able to add missing context from offline, telephone, informal, and other interactions; correct or clarify captured information; and provide notes or files where appropriate.
+**Example:** Email may establish an application/inquiry, interview invitation, or rejection, while a telephone discussion may require a manual note. The system must not assume a lack of digital evidence means the event did not occur.
+**Design goals:** Low-friction input; usable structured notes alongside free-text; traceable origins of facts (integration versus human); correction and conflict handling; distinguish verified records from AI inference; no unsupported assumption of continuous all-access synchronization.
+**Safety/technical boundary:** Automatically collect only necessary, authorized data for defined purposes; respect consent and permissions, data minimization, retention requirements and source API limits. More data is not always better. Do not treat access to a connected inbox or transcript as unlimited permission to ingest/store it indefinitely.
+**Not decided:** Which integrations to build first, sync frequency, precise data fields, recording/transcription capabilities, ingestion architecture or specific UI.
+
 ## Stage status
 - Stage 1 (full product specification): In progress.
 - MVP feature selection: Not yet finalized. Do not treat the complete long-term vision as an MVP requirement.
