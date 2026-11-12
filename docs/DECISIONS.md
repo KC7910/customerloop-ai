@@ -43,6 +43,12 @@ This file records decisions made by the founders during product discovery and de
 **Safety/technical boundary:** Automatically collect only necessary, authorized data for defined purposes; respect consent and permissions, data minimization, retention requirements and source API limits. More data is not always better. Do not treat access to a connected inbox or transcript as unlimited permission to ingest/store it indefinitely.
 **Not decided:** Which integrations to build first, sync frequency, precise data fields, recording/transcription capabilities, ingestion architecture or specific UI.
 
+## D-006 — AI discovery: proactive plus on-demand intelligence
+**Status:** Broad product principle agreed; frequency, thresholds and technical implementation remain undecided (12 November 2026).
+**Decision:** CustomerLoop should proactively surface selective, consequential findings from relevant marketing, sales, BD and retention data; users can also ask questions or request deeper analysis. Avoid overwhelming users with low-value notifications. Distinguish emerging observations from well-supported findings, and show supporting evidence and uncertainty.
+**Critical nuance:** Hybrid proactive + on-demand is not inherently cheaper than proactive-only. Lower processing cost comes from how often data is processed, where inexpensive rules/statistics replace full AI analysis, deduplication, selective triggers, caching, batching, and choice of model. On-demand inquiries introduce additional usage costs. Design for alert usefulness and spend controls without blindly sacrificing detection quality.
+**Not decided:** Exact alert triggers/thresholds, notification cadences, role-specific delivery, query UX, model selection or spending limits.
+
 ## Stage status
 - Stage 1 (full product specification): In progress.
 - MVP feature selection: Not yet finalized. Do not treat the complete long-term vision as an MVP requirement.
