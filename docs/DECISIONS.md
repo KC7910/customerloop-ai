@@ -49,6 +49,13 @@ This file records decisions made by the founders during product discovery and de
 **Critical nuance:** Hybrid proactive + on-demand is not inherently cheaper than proactive-only. Lower processing cost comes from how often data is processed, where inexpensive rules/statistics replace full AI analysis, deduplication, selective triggers, caching, batching, and choice of model. On-demand inquiries introduce additional usage costs. Design for alert usefulness and spend controls without blindly sacrificing detection quality.
 **Not decided:** Exact alert triggers/thresholds, notification cadences, role-specific delivery, query UX, model selection or spending limits.
 
+## D-007 — User-configurable, bounded AI autonomy
+**Status:** Agreed high-level product principle; per-action policy and MVP scope remain open.
+**Decision:** CustomerLoop should support selective autonomous execution of permitted actions. Authorized company users can configure which action categories AI may execute automatically and which require human sign-off. This is a configurable version of selective autonomy (previous Option C), not unrestricted agency.
+**Safety/administration guardrails:** Organizational administrators set maximum permissions, policies, scopes and budget limits; individual users cannot grant themselves privileges beyond those boundaries. High-risk or irreversible actions may require mandatory approval regardless of user preference. Record all AI actions with provenance; allow pausing/revoking autonomy; apply spending/rate limits and safe rollback when feasible. Existing platform and customer permissions still apply.
+**Examples for future evaluation:** Auto-create internal draft/task where authorized; require sign-off for sending external messages, deleting records, material spend changes or other sensitive actions, subject to organization policy.
+**Not decided:** Which exact actions are eligible, approval thresholds, responsible approvers, settings UI, technical controls, and which capabilities are part of MVP.
+
 ## Stage status
 - Stage 1 (full product specification): In progress.
 - MVP feature selection: Not yet finalized. Do not treat the complete long-term vision as an MVP requirement.
