@@ -103,6 +103,13 @@ This file records decisions made by the founders during product discovery and de
 **Caveat:** This is a product focus hypothesis, not validation of market demand, willingness to pay or best customer segment. Specific customer profiles and first workflows will need testing.
 **Not decided:** B2B/B2C exclusion, target industry or company size, launch geography, initial integrations, first MVP workflow, or when transaction-heavy capabilities will be added.
 
+## D-014 — CRM optional; integrate or use lightweight native CRM
+**Status:** Agreed full-product principle (13 November 2026); precise features and MVP sequencing still open.
+**Decision:** CustomerLoop should not require an existing CRM. Companies with a supported CRM can integrate it and continue using their existing tool. Companies without a CRM should be able to use an appropriately scoped native customer-management workspace inside CustomerLoop, including the information necessary for CustomerLoop's relationship history and closed-loop intelligence. This is not a commitment to build a feature-for-feature replacement for HubSpot, Salesforce or other full CRM suites.
+**Broader strategy:** Integrate with fundamental business tools such as email, meeting/video calls and established CRMs rather than trying to replace them. Native capabilities are justified where necessary to give customers a useful product without external dependencies or to differentiate.
+**Design considerations:** Avoid forcing duplicate data entry; integrated CRM and native records should present a coherent view. Define a source of truth, synchronization direction, conflict resolution, permissions and what happens if integrations disconnect before implementing.
+**Not decided:** Native CRM feature list; which vendors to support first; two-way vs read-only sync; contact/account/deal schemas; migration/import and deduplication; MVP availability and pricing.
+
 ## Stage status
 - Stage 1 (full product specification): In progress.
 - MVP feature selection: Not yet finalized. Do not treat the complete long-term vision as an MVP requirement.
