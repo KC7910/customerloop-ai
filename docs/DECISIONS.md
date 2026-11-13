@@ -57,7 +57,7 @@ This file records decisions made by the founders during product discovery and de
 **Not decided:** Which exact actions are eligible, approval thresholds, responsible approvers, settings UI, technical controls, and which capabilities are part of MVP.
 
 ## D-008 — Cross-company learning and shared intelligence
-**Status:** OPEN: exploration only; no choice to pool client data or train shared models.
+**Status:** Level 1 first-build approach agreed (13 November 2026); Levels 2 and 3 remain future options, not approved for data pooling or training.
 **Question:** Can CustomerLoop create cross-company network/data advantages while ensuring customers cannot access each other's proprietary records or infer commercially sensitive information?
 **Architecture levels under review:**
 1. One common general-purpose AI engine, with strictly separate customer data, prompts, retrieval indices, records and memories. No cross-company learning from customer-provided data.
@@ -72,6 +72,14 @@ This file records decisions made by the founders during product discovery and de
 **Concept:** If legally permitted cross-company intelligence demonstrably improves customer outcomes, consider charging for distinct additional capabilities (e.g., privacy-safe industry benchmarks, comparable-cohort insights, advanced analytics, specialized predictive services). Do not automatically map technical approaches (separate tenant, pooled statistics, shared model training) into subscription tiers.
 **Risks/testing:** More pooled data need not improve outcomes due to heterogeneous firms, inconsistent definitions, selection effects and negative transfer. Validate performance on held-out data per company/segment against tenant-only baselines, checking calibration, usefulness and potential harm. Keep confidential data segregated; screen any cross-company product for GDPR, contractual, trade-secret and competition concerns; never assume statistical aggregation suffices. Do not artificially degrade the accuracy of the core product solely to differentiate subscription tiers.
 **Unresolved:** Eligibility/participation, pricing, premium feature boundaries, contribution incentives, benchmark design, sector comparisons, permissions and launch timing.
+
+## D-010 — Stage cross-company learning over time: Level 1 first
+**Status:** Agreed development sequencing (13 November 2026).
+**Decision:** Start the initial CustomerLoop build with Level 1: shared AI technology but each client company's customer/commercial records, derived intelligence and model context remain isolated. Do not build cross-tenant analytics (Level 2) or pooled model training (Level 3) as requirements of the first build. They remain possible later capabilities, subject to demonstrated value, legal permission, security and economic feasibility.
+**Clarification:** 'AI learns from the company' may initially mean analyzing its historical data, indexed retrieval, rules, and company-specific analytics, not necessarily training or fine-tuning a bespoke foundation model.
+**Forward compatibility:** Keep clear organizational boundaries and traceable data provenance; design for future extension where reasonably inexpensive. Do not pre-build unvalidated cross-company learning infrastructure.
+**Hypothesis to test:** More comparable, high-quality data *may* improve predictions, but improvements are not automatic even among similar companies. Benchmark later shared approaches against isolated-company baselines on held-out outcomes.
+**Not decided:** Exact initial MVP features or integration list, analytics methodology, subscription packages, prices, whether Levels 2/3 will ever launch, or legal grounds for pooled use.
 
 ## Stage status
 - Stage 1 (full product specification): In progress.
