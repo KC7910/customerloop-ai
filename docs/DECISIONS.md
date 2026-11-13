@@ -110,6 +110,13 @@ This file records decisions made by the founders during product discovery and de
 **Design considerations:** Avoid forcing duplicate data entry; integrated CRM and native records should present a coherent view. Define a source of truth, synchronization direction, conflict resolution, permissions and what happens if integrations disconnect before implementing.
 **Not decided:** Native CRM feature list; which vendors to support first; two-way vs read-only sync; contact/account/deal schemas; migration/import and deduplication; MVP availability and pricing.
 
+## D-015 — Historical data onboarding: maximize useful authorized history
+**Status:** Agreed product principle (November 2026); integration implementation and initial MVP scope remain open.
+**Decision:** CustomerLoop should be able to import all available, relevant and authorized historical customer and commercial information, rather than imposing an arbitrary time cutoff. The company should be able to control the scope of historical import and exclude sources or records where appropriate.
+**Product behavior:** Evaluate the relevance and reliability of older information in light of changed products, customer segments, sales processes and market conditions. Preserve temporal context and distinguish dated evidence from current trends. Use appropriate processing strategies to control ingestion and AI costs without arbitrarily sacrificing valuable history.
+**Safeguards:** Respect processing purposes, permissions, retention rules, confidentiality and security. "All available" does not mean indiscriminately ingesting unrelated private data.
+**Not decided:** Specific import connectors, extraction mechanics, UI, record-level controls, sync schedules, processing budgets, default historical ranges or initial MVP scope.
+
 ## Stage status
 - Stage 1 (full product specification): In progress.
 - MVP feature selection: Not yet finalized. Do not treat the complete long-term vision as an MVP requirement.
