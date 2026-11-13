@@ -56,6 +56,17 @@ This file records decisions made by the founders during product discovery and de
 **Examples for future evaluation:** Auto-create internal draft/task where authorized; require sign-off for sending external messages, deleting records, material spend changes or other sensitive actions, subject to organization policy.
 **Not decided:** Which exact actions are eligible, approval thresholds, responsible approvers, settings UI, technical controls, and which capabilities are part of MVP.
 
+## D-008 — Cross-company learning and shared intelligence
+**Status:** OPEN: exploration only; no choice to pool client data or train shared models.
+**Question:** Can CustomerLoop create cross-company network/data advantages while ensuring customers cannot access each other's proprietary records or infer commercially sensitive information?
+**Architecture levels under review:**
+1. One common general-purpose AI engine, with strictly separate customer data, prompts, retrieval indices, records and memories. No cross-company learning from customer-provided data.
+2. Permitted, sufficiently protected pooled/statistical learning, subject to cohort representativeness, aggregation safeguards, privacy, confidentiality, customer contracts and competition-law screening.
+3. Shared models actually trained/fine-tuned from multiple organizations' permitted data, with additional risk of personal-data memorization/extraction and complex processing roles.
+**Key constraints to assess:** GDPR controller/processor roles and lawful purposes of re-use; data-subject privacy and potential DPIA; anonymisation vs pseudonymisation; confidentiality, trade secrets and vendor contracts; competitive information exchange among rival customers; AI Act use-case obligations; subprocessor and international transfer safeguards; and effective isolation/security.
+**Product implication:** Customers should not see other customers' underlying data by default; that restriction alone does not make pooled training legal or risk free. Never assume that an enterprise client's opt-in overrides obligations toward its own customers, prospects, or employees. Test whether pooled patterns actually improve predictive outcomes versus tenant-only baselines.
+**Status of permission:** No cross-tenant pooled analytics, model training, or transfers are approved by this decision log.
+
 ## Stage status
 - Stage 1 (full product specification): In progress.
 - MVP feature selection: Not yet finalized. Do not treat the complete long-term vision as an MVP requirement.
