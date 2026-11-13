@@ -117,6 +117,13 @@ This file records decisions made by the founders during product discovery and de
 **Safeguards:** Respect processing purposes, permissions, retention rules, confidentiality and security. "All available" does not mean indiscriminately ingesting unrelated private data.
 **Not decided:** Specific import connectors, extraction mechanics, UI, record-level controls, sync schedules, processing budgets, default historical ranges or initial MVP scope.
 
+## D-016 — Handle incomplete and contradictory evidence with selective clarification
+**Status:** Agreed product principle (November 2026); detailed implementation and MVP scope open.
+**Decision:** CustomerLoop should automatically reconcile routine, low-risk discrepancies when evidence is sufficiently clear; continue useful analysis when nonessential information is missing; and ask users to clarify or approve when uncertainty could materially alter a consequential recommendation or action.
+**Illustrative cases:** An accepted Outlook reschedule may resolve a stale calendar entry; conflicting deal value, confirmed customer budget, and salesperson estimate must remain distinct until clarified. Record information provenance, timestamps, uncertainty and user-confirmed corrections rather than falsely choosing a single 'fact.'
+**Governance:** Any actual changes to external systems are constrained by organization/user permissions and the AI autonomy policy (D-007). Do not treat an inferred resolution as necessarily verified. Cost/impact of error should influence escalation.
+**Not decided:** Confidence thresholds, tie-breaking rules, clarification UI, system-of-record update policy, or exact MVP behavior.
+
 ## Stage status
 - Stage 1 (full product specification): In progress.
 - MVP feature selection: Not yet finalized. Do not treat the complete long-term vision as an MVP requirement.
