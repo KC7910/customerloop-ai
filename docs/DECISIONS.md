@@ -81,6 +81,13 @@ This file records decisions made by the founders during product discovery and de
 **Hypothesis to test:** More comparable, high-quality data *may* improve predictions, but improvements are not automatic even among similar companies. Benchmark later shared approaches against isolated-company baselines on held-out outcomes.
 **Not decided:** Exact initial MVP features or integration list, analytics methodology, subscription packages, prices, whether Levels 2/3 will ever launch, or legal grounds for pooled use.
 
+## D-011 — Closed-loop recommendation and outcome learning
+**Status:** Agreed core product principle (13 November 2026); MVP depth and methodology remain open.
+**Decision:** CustomerLoop must track not only recommendations, but whether authorized users accepted, rejected, modified or executed them and what subsequently happened. Use both successful and unsuccessful outcomes to inform future evidence-backed recommendations across marketing, sales, BD and retention. This outcome-feedback loop is fundamental to the intended product rather than a possible optional enhancement.
+**Minimum conceptual flow:** Opportunity/signal → recommendation (with rationale and intended KPI) → decision and action status → relevant outcome over an appropriate time horizon → assessment and updated future recommendations.
+**Important rigor:** Track provenance, users' reasons for rejection where offered, delays and missing outcomes. Do not mistake a temporal association for causality. Support baselines, comparison cohorts or experiments when practical; qualify uncertain/low-sample claims. Do not imply a model necessarily updates its weights automatically: storing outcomes and consulting learned insights can work without model retraining.
+**Unresolved:** Precise outcome measurements, attribution/experiment methods, data-retention periods, UI, automation, integration dependencies and which subset of feedback-loop features must ship in first MVP.
+
 ## Stage status
 - Stage 1 (full product specification): In progress.
 - MVP feature selection: Not yet finalized. Do not treat the complete long-term vision as an MVP requirement.
