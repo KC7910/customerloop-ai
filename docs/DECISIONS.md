@@ -67,6 +67,12 @@ This file records decisions made by the founders during product discovery and de
 **Product implication:** Customers should not see other customers' underlying data by default; that restriction alone does not make pooled training legal or risk free. Never assume that an enterprise client's opt-in overrides obligations toward its own customers, prospects, or employees. Test whether pooled patterns actually improve predictive outcomes versus tenant-only baselines.
 **Status of permission:** No cross-tenant pooled analytics, model training, or transfers are approved by this decision log.
 
+## D-009 — Cross-company intelligence monetization (hypothesis)
+**Status:** Promising commercial hypothesis, NOT settled packaging or prices.
+**Concept:** If legally permitted cross-company intelligence demonstrably improves customer outcomes, consider charging for distinct additional capabilities (e.g., privacy-safe industry benchmarks, comparable-cohort insights, advanced analytics, specialized predictive services). Do not automatically map technical approaches (separate tenant, pooled statistics, shared model training) into subscription tiers.
+**Risks/testing:** More pooled data need not improve outcomes due to heterogeneous firms, inconsistent definitions, selection effects and negative transfer. Validate performance on held-out data per company/segment against tenant-only baselines, checking calibration, usefulness and potential harm. Keep confidential data segregated; screen any cross-company product for GDPR, contractual, trade-secret and competition concerns; never assume statistical aggregation suffices. Do not artificially degrade the accuracy of the core product solely to differentiate subscription tiers.
+**Unresolved:** Eligibility/participation, pricing, premium feature boundaries, contribution incentives, benchmark design, sector comparisons, permissions and launch timing.
+
 ## Stage status
 - Stage 1 (full product specification): In progress.
 - MVP feature selection: Not yet finalized. Do not treat the complete long-term vision as an MVP requirement.
