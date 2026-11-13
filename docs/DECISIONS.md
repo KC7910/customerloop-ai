@@ -95,6 +95,14 @@ This file records decisions made by the founders during product discovery and de
 **Guardrails:** Distinguish general guidance from validated company-specific findings; do not invent benchmarks or specific numeric targets as facts. Understand trade-offs among acquisition, profitability, retention and growth. Company goals may conflict and need explicit prioritization.
 **Not decided:** Exact goal configuration UX, candidate metric library, decision ownership by role, KPI weighting, target-setting algorithms or initial MVP scope.
 
+## D-013 — Initial customer focus: interaction-heavy, future transaction-heavy support
+**Status:** Agreed product direction (November 2026); target industry/ICP and precise MVP scope still open.
+**Decision:** CustomerLoop's long-term product should support both interaction-heavy and transaction-heavy business models, regardless of B2B/B2C designation. For the initial build and early pilots, prioritize interaction-heavy businesses where emails, meetings, calls, sales/BD and retention conversations produce fragmented information and actionable improvement opportunities.
+**Why:** The same core loop (capture → connect/contextualize → analyze → recommend/act → measure → learn) can apply to both, but data models, integrations, volumes, metrics and recommended actions differ substantially. Focusing first makes development and evidence gathering more tractable.
+**Future direction:** Preserve reasonable extensibility for high-volume transaction events, e-commerce funnels and behavioral data without pre-building transaction-specific integrations and analytics now.
+**Caveat:** This is a product focus hypothesis, not validation of market demand, willingness to pay or best customer segment. Specific customer profiles and first workflows will need testing.
+**Not decided:** B2B/B2C exclusion, target industry or company size, launch geography, initial integrations, first MVP workflow, or when transaction-heavy capabilities will be added.
+
 ## Stage status
 - Stage 1 (full product specification): In progress.
 - MVP feature selection: Not yet finalized. Do not treat the complete long-term vision as an MVP requirement.
