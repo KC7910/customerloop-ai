@@ -172,6 +172,13 @@ This file records decisions made by the founders during product discovery and de
 **Future possibility, explicitly deferred:** If CustomerLoop eventually gains a meaningful customer base and discovers validated demand, consider a *separate complementary product* for product teams (e.g., product-feedback intelligence), potentially using an appropriate, permissioned connection to CustomerLoop insights. This is not a current roadmap commitment and should not expand CustomerLoop's initial core scope.
 **Not decided:** Exact data tagging/reporting options, future adjacent-product strategy, shared-data permissions, or exceptions driven by validated customer demand.
 
+## D-023 — Cross-functional pilots first, departmental entry as fallback
+**Status:** Agreed go-to-market testing priority (14 November 2026); final first-pilot selection and thresholds open.
+**Decision:** Prioritize early pilots involving at least two commercial functions (e.g., marketing and sales, or sales and retention) so CustomerLoop can demonstrate and validate its core value proposition: better business decisions from combining information across organizational silos. Do not require organization-wide adoption.
+**Commercial flexibility:** If initial outreach/pitches show inadequate traction, consider a narrower department-first pilot (e.g., sales only) as an entry point to the customer, even though it would demonstrate only part of CustomerLoop's distinctive value. Treat this as a pragmatic fallback, not a rejection of cross-functional intelligence.
+**Validation distinction:** A successful single-department pilot can validate engagement, local workflow usefulness and willingness to pay for that narrower service; it does not, by itself, validate cross-department synergies. Track adoption hurdles and why prospects decline broader participation rather than assuming the product thesis is invalid.
+**Not decided:** What counts as insufficient traction, exact pilot scope and customer profile, price, team recruitment strategy or rollout milestones.
+
 ## Stage status
 - Stage 1 (full product specification): In progress.
 - MVP feature selection: Not yet finalized. Do not treat the complete long-term vision as an MVP requirement.
