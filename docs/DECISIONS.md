@@ -124,6 +124,14 @@ This file records decisions made by the founders during product discovery and de
 **Governance:** Any actual changes to external systems are constrained by organization/user permissions and the AI autonomy policy (D-007). Do not treat an inferred resolution as necessarily verified. Cost/impact of error should influence escalation.
 **Not decided:** Confidence thresholds, tie-breaking rules, clarification UI, system-of-record update policy, or exact MVP behavior.
 
+## D-017 — Central CustomerLoop workspace as initial employee interface
+**Status:** Agreed initial product/UI distribution decision (November 2026); future outbound channels not excluded.
+**Decision:** Start with Option A: employees primarily discover, review and act on insights, recommendations and approval requests inside CustomerLoop's own application. Do not make delivery embedded in external email, CRM or chat apps a requirement for the first build. Distinguish inbound integrations/data collection from outbound presentation and execution; choosing an in-app experience does not negate agreed integrations (D-002, D-005, D-014) or approved actions in other systems (D-007).
+**Rationale:** Avoid the costs and complexities of maintaining multiple external user surfaces initially; maintain coherent product experience, controls, visibility and learning loop. Owner hypothesizes app engagement and data capture may improve retention.
+**Critical nuance:** Maximizing user time in the app is not the same as maximizing customer value, defensibility, useful data quality or retention. Automated inbound synchronization, outcomes and completed actions can generate valuable learning even when users spend little time in the interface. Avoid artificial friction that forces app visits; measure active workflows, outcomes, reliability and stickiness instead.
+**Risk:** If users do not regularly enter the app, important proactive alerts and follow-ups may be missed. Design strong in-app prioritization and evaluate timely, permission-aware external notifications or embedded workflows later based on actual usage and customer needs.
+**Not decided:** Detailed UI/screens, exact notification channels, launch integration list, future adoption of options B/C, or alert delivery thresholds.
+
 ## Stage status
 - Stage 1 (full product specification): In progress.
 - MVP feature selection: Not yet finalized. Do not treat the complete long-term vision as an MVP requirement.
