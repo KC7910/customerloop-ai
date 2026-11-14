@@ -139,6 +139,13 @@ This file records decisions made by the founders during product discovery and de
 **Example:** Marketing may receive a suitably protected trend about recurring competitive concerns from retention discussions without automatically receiving customer identity, pricing, transcripts or confidential negotiations.
 **Not decided:** Specific default roles, who can grant permissions, role inheritance, field-level policies, approval workflow, tenant settings, or initial MVP implementation scope.
 
+## D-019 — Guided company-specific customization on a standard foundation
+**Status:** Agreed product principle (14 November 2026); detailed templates, boundaries and MVP scope open.
+**Decision:** CustomerLoop should offer standardized core structures and ready-to-use workflows/templates, with guided customization to fit each company's business processes, stages, fields, KPIs and relevant rules. The underlying intelligence and core data concepts must remain coherent across configurations, rather than requiring every company to adopt a single rigid workflow or supporting unconstrained bespoke software.
+**Examples:** A B2B software sales process, real estate inquiry/viewing process, and agency prospect-to-account lifecycle may use different configured stages and language.
+**Design safeguards:** Maintain consistent underlying semantics for key outcomes (e.g. won/lost), stage histories and metrics; ensure AI understands company-specific definitions and changes over time. Avoid uncontrolled configuration that breaks integrated data or analysis; respect permissions on customization.
+**Not decided:** Which configurations are allowed, exact template library, who can edit workflows, migration/validation of changed stages, UI or MVP implementation.
+
 ## Stage status
 - Stage 1 (full product specification): In progress.
 - MVP feature selection: Not yet finalized. Do not treat the complete long-term vision as an MVP requirement.
