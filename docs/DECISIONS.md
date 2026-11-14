@@ -169,7 +169,8 @@ This file records decisions made by the founders during product discovery and de
 **Decision:** CustomerLoop's core mission is to connect information and intelligence across sales, marketing, business development and retention to improve their existing customer-facing activities and business outcomes. It should not proactively become a product development, feature prioritization, new-service innovation or corporate strategy platform merely because its customer data can reveal adjacent opportunities.
 **Practical distinction:** Customer comments about a missing product feature may be relevant *evidence* when explaining why deals were lost, why customers churned, or how to qualify or position existing offerings. That does not imply CustomerLoop should recommend that the company build the feature or manage product roadmaps.
 **Rationale:** Preserve one coherent product mission and avoid adjacent scope creep. A technically possible or potentially valuable analysis is not automatically within CustomerLoop's intended job.
-**Not decided:** Exact data tagging/reporting options, future adjacent-market strategy or exceptions driven by validated customer demand.
+**Future possibility, explicitly deferred:** If CustomerLoop eventually gains a meaningful customer base and discovers validated demand, consider a *separate complementary product* for product teams (e.g., product-feedback intelligence), potentially using an appropriate, permissioned connection to CustomerLoop insights. This is not a current roadmap commitment and should not expand CustomerLoop's initial core scope.
+**Not decided:** Exact data tagging/reporting options, future adjacent-product strategy, shared-data permissions, or exceptions driven by validated customer demand.
 
 ## Stage status
 - Stage 1 (full product specification): In progress.
