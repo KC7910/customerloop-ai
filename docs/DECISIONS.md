@@ -146,6 +146,14 @@ This file records decisions made by the founders during product discovery and de
 **Design safeguards:** Maintain consistent underlying semantics for key outcomes (e.g. won/lost), stage histories and metrics; ensure AI understands company-specific definitions and changes over time. Avoid uncontrolled configuration that breaks integrated data or analysis; respect permissions on customization.
 **Not decided:** Which configurations are allowed, exact template library, who can edit workflows, migration/validation of changed stages, UI or MVP implementation.
 
+## D-020 — Optimize customer-facing business processes, not employee performance
+**Status:** Agreed product-scope principle (14 November 2026); specific metrics and insights remain open.
+**Decision:** CustomerLoop should primarily identify, recommend and measure improvements in how organizations attract, convert, serve, retain and expand customer relationships. It should not be positioned or initially built as a platform for named employee performance rankings, employee appraisals, HR/L&D coaching programs or training-course delivery.
+**Boundary:** CustomerLoop may use authorized, appropriately protected information about which approaches work in particular interactions to identify reusable practices and give contextual next-action suggestions. It may personalize assistance for the employee currently handling a lead or account. That is not authorization to evaluate, rank or infer individual employee quality for managers.
+**Rationale:** Keep a coherent commercial/customer intelligence vision; avoid adjacent HR platform scope creep, intrusive monitoring and unreliable comparisons across employees with different customer mixes or responsibilities.
+**Safeguards:** Access and processing restrictions still apply to employee-related data (D-018), and AI-generated process insights must not be repackaged into employee scores by default. Distinguish a process pattern from an individual's performance, and observed outcomes from causal effects.
+**Not decided:** Detailed metric definitions, exactly which employee-related fields can be used, consent/worker-law compliance in each market, and initial MVP process analytics.
+
 ## Stage status
 - Stage 1 (full product specification): In progress.
 - MVP feature selection: Not yet finalized. Do not treat the complete long-term vision as an MVP requirement.
