@@ -154,6 +154,14 @@ This file records decisions made by the founders during product discovery and de
 **Safeguards:** Access and processing restrictions still apply to employee-related data (D-018), and AI-generated process insights must not be repackaged into employee scores by default. Distinguish a process pattern from an individual's performance, and observed outcomes from causal effects.
 **Not decided:** Detailed metric definitions, exactly which employee-related fields can be used, consent/worker-law compliance in each market, and initial MVP process analytics.
 
+## D-021 — Conversation assistance: before/after first, live assistance as future premium candidate
+**Status:** Agreed initial sequencing (14 November 2026); future feature and pricing not committed.
+**Decision:** Prioritize asynchronous pre-meeting preparation, post-conversation analysis, follow-up recommendations and feedback-loop measurement for the initial CustomerLoop product. Real-time in-call suggestion/co-pilot capability is a possible later extension, not a requirement for the first build.
+**Potential commercialization:** If validated, live conversation guidance may be packaged as an optional paid capability / higher subscription tier, similar to the *commercial hypothesis* of offering additional paid cross-company intelligence (D-009). These are distinct dimensions: conversation-assistance features vs sources of learning; neither premium structure has been finalized.
+**Why defer:** Live transcription and streaming, low-latency analysis, call-platform compatibility, employee distraction, consent/privacy and higher runtime costs add complexity. It is not inherently an HR/employee evaluation feature if aimed at customer outcomes, but keep D-020 boundary.
+**Nonnegotiable:** Appropriate notice/consent and permissions for processing live calls, controlled handling of transcripts, no surreptitious monitoring, explicit users' ability to ignore suggestions.
+**Not decided:** Whether real-time assistance will be built, vendor integrations, rollout timing, exact packaging/pricing or MVP specifics.
+
 ## Stage status
 - Stage 1 (full product specification): In progress.
 - MVP feature selection: Not yet finalized. Do not treat the complete long-term vision as an MVP requirement.
