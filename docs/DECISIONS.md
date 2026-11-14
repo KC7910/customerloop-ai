@@ -132,6 +132,13 @@ This file records decisions made by the founders during product discovery and de
 **Risk:** If users do not regularly enter the app, important proactive alerts and follow-ups may be missed. Design strong in-app prioritization and evaluate timely, permission-aware external notifications or embedded workflows later based on actual usage and customer needs.
 **Not decided:** Detailed UI/screens, exact notification channels, launch integration list, future adoption of options B/C, or alert delivery thresholds.
 
+## D-018 — Cross-functional intelligence with granular company-controlled access
+**Status:** Agreed product principle (14 November 2026); permissions design and UI details not yet specified.
+**Decision:** CustomerLoop should derive useful insights across marketing, sales/BD, retention and other functions using authorized business information, but must enforce compartmentalized access. Each customer company should configure which departments, teams, roles and individual employees may see specific underlying information and derived insights. High-level management may be granted broad visibility or an organization-wide perspective where company policy and applicable rights permit it; all-access must not be assumed solely from seniority.
+**Safeguards:** Apply least privilege by default, including to AI-generated summaries, searches and cross-department recommendations, not merely original documents. Prevent sensitive source content being exposed or reconstructed through derived output; log privileged access and permission changes. Role/group permissions may be supplemented with user-specific exceptions, where allowed. Organizational administrators govern access, subject to legal and contractual constraints.
+**Example:** Marketing may receive a suitably protected trend about recurring competitive concerns from retention discussions without automatically receiving customer identity, pricing, transcripts or confidential negotiations.
+**Not decided:** Specific default roles, who can grant permissions, role inheritance, field-level policies, approval workflow, tenant settings, or initial MVP implementation scope.
+
 ## Stage status
 - Stage 1 (full product specification): In progress.
 - MVP feature selection: Not yet finalized. Do not treat the complete long-term vision as an MVP requirement.
