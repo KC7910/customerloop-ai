@@ -164,6 +164,13 @@ This file records decisions made by the founders during product discovery and de
 **Packaging note:** A future premium feature remains a hypothesis to evaluate in ordinary product validation, not a claim that the user is inventing features without value.
 **Not decided:** Whether real-time assistance will be built, vendor integrations, rollout timing, exact packaging/pricing or MVP specifics.
 
+## D-022 — Core scope: cross-functional commercial optimization, not product strategy
+**Status:** Agreed product boundary (November 2026); specific recommendation types remain open.
+**Decision:** CustomerLoop's core mission is to connect information and intelligence across sales, marketing, business development and retention to improve their existing customer-facing activities and business outcomes. It should not proactively become a product development, feature prioritization, new-service innovation or corporate strategy platform merely because its customer data can reveal adjacent opportunities.
+**Practical distinction:** Customer comments about a missing product feature may be relevant *evidence* when explaining why deals were lost, why customers churned, or how to qualify or position existing offerings. That does not imply CustomerLoop should recommend that the company build the feature or manage product roadmaps.
+**Rationale:** Preserve one coherent product mission and avoid adjacent scope creep. A technically possible or potentially valuable analysis is not automatically within CustomerLoop's intended job.
+**Not decided:** Exact data tagging/reporting options, future adjacent-market strategy or exceptions driven by validated customer demand.
+
 ## Stage status
 - Stage 1 (full product specification): In progress.
 - MVP feature selection: Not yet finalized. Do not treat the complete long-term vision as an MVP requirement.
