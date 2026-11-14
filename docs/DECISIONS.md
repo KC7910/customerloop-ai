@@ -179,6 +179,13 @@ This file records decisions made by the founders during product discovery and de
 **Validation distinction:** A successful single-department pilot can validate engagement, local workflow usefulness and willingness to pay for that narrower service; it does not, by itself, validate cross-department synergies. Track adoption hurdles and why prospects decline broader participation rather than assuming the product thesis is invalid.
 **Not decided:** What counts as insufficient traction, exact pilot scope and customer profile, price, team recruitment strategy or rollout milestones.
 
+## D-024 — Lightweight coordination for CustomerLoop recommendations
+**Status:** Agreed product principle (November 2026); specific implementation and MVP scope open.
+**Decision:** CustomerLoop should support lightweight cross-functional coordination of actions directly arising from its own intelligence and recommendations. Relevant teams/users can see recommended actions, assign ownership, track approval/implementation status and check outcomes within the shared CustomerLoop workspace. This helps make the closed-loop recommendation system (D-011) real and actionable.
+**Explicit scope boundary:** Do not attempt to replace general-purpose project management systems (e.g., Asana, Monday.com). CustomerLoop should not become a generic project/task management product: tracking is scoped to actions arising from its own analyses and recommendations. Where useful and technically feasible, integrate with existing project-management tools in the future, consistent with the integration-first approach.
+**Permissions:** Respect company-set departmental and individual visibility/action permissions (D-018), and policy-controlled automation/approvals (D-007).
+**Not decided:** Exact task fields, reminders, cross-department approval flow, supported external integrations, UI, and first-MVP scope.
+
 ## Stage status
 - Stage 1 (full product specification): In progress.
 - MVP feature selection: Not yet finalized. Do not treat the complete long-term vision as an MVP requirement.
