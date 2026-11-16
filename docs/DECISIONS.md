@@ -186,6 +186,13 @@ This file records decisions made by the founders during product discovery and de
 **Permissions:** Respect company-set departmental and individual visibility/action permissions (D-018), and policy-controlled automation/approvals (D-007).
 **Not decided:** Exact task fields, reminders, cross-department approval flow, supported external integrations, UI, and first-MVP scope.
 
+## D-025 — Justified experiments recommended by AI, authorized by humans
+**Status:** Agreed product principle (16 November 2026); MVP experimentation scope open.
+**Decision:** CustomerLoop may suggest controlled experiments (e.g., marketing message A/B tests, sales process trials) when they are likely to resolve consequential uncertainty and the expected business value warrants the time, cost, sample size and implementation risk. Employees with appropriate authority decide whether an experiment proceeds; CustomerLoop must not initiate an experiment without that human approval, regardless of general configurable automation permissions.
+**Closed-loop integration:** Proposals should state the hypothesis, intended outcomes/KPIs, alternatives/control, relevant commercial risks, requirements and expected evaluation method. Track approval, setup, implementation, measured outcomes and uncertainty to update future advice.
+**Safeguards:** Do not require experiments for every recommendation. Avoid claims of causation from simple before/after observations; evaluate sample size and practical feasibility, ensure any experiment respects budgets, permissions, privacy and customer-impact constraints.
+**Not decided:** Exact experimentation feature set, eligible tests, evaluation methods, threshold for proposing an experiment, integration support or launch tier.
+
 ## Stage status
 - Stage 1 (full product specification): In progress.
 - MVP feature selection: Not yet finalized. Do not treat the complete long-term vision as an MVP requirement.
