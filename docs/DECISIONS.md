@@ -193,6 +193,13 @@ This file records decisions made by the founders during product discovery and de
 **Safeguards:** Do not require experiments for every recommendation. Avoid claims of causation from simple before/after observations; evaluate sample size and practical feasibility, ensure any experiment respects budgets, permissions, privacy and customer-impact constraints.
 **Not decided:** Exact experimentation feature set, eligible tests, evaluation methods, threshold for proposing an experiment, integration support or launch tier.
 
+## D-026 — Evidence-first recommendations; financial impact estimates optional
+**Status:** Preferred decision (16 November 2026); user leaned Option A based on uncertainty about data availability and customer willingness to share financial information. Treat as the working direction, subject to explicit revision.
+**Decision direction:** CustomerLoop should focus on well-supported insights, recommendations, operational outcomes and clear uncertainty. Financial-impact estimation is NOT mandatory for every recommendation and sophisticated predictive financial modeling is not a prerequisite for initial product value. Do not require clients to grant additional sensitive financial-data access to receive core intelligence.
+**Permitted enhancement:** Where authorized and reliable operational/financial inputs are already available, CustomerLoop may present conditional scenario calculations with transparent assumptions (e.g., extra conversions × average deal value), not falsely precise forecasts or causal estimates. Explain missing inputs, distinguish revenue from profit and keep speculative estimates clearly labeled.
+**Rationale:** Financial consequences require relevant baseline metrics, costs, margins, attributable impacts and credible improvement assumptions, which may be absent, unreliable or too sensitive for clients to share.
+**Not decided:** Which outcome calculations ship in MVP, which financial fields can be accepted, advanced forecasting roadmap or paid packaging.
+
 ## Stage status
 - Stage 1 (full product specification): In progress.
 - MVP feature selection: Not yet finalized. Do not treat the complete long-term vision as an MVP requirement.
