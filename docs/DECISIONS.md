@@ -207,6 +207,12 @@ This file records decisions made by the founders during product discovery and de
 **Guardrails:** Keep the core product independently valuable. Externally sourced facts require relevance/source checks, proper licensing and protected handling of confidential company data; external context must not be treated as proof of causation. Consider quotas and cost controls.
 **Not decided:** Provider/API, exact trigger conditions, launch timing, tier names, pricing, bundling, included usage or whether external research proves economically viable.
 
+## D-028 — Build-workspace scope and company-size flexibility
+**Status:** Agreed scope clarification (16 November 2026).
+**Workspace focus:** This conversation and its product decisions concern HOW to build CustomerLoop: product behavior, requirements, data architecture, integrations, security/permissions, AI learning and execution, UX, implementation, testing and rollout engineering. Do not introduce go-to-market segmentation, sales strategy, budget, pricing or fundraising as standalone discussion topics here. Record earlier potential premium capabilities as deferred product hypotheses only; commercial planning belongs elsewhere.
+**Company-size decision:** Do NOT choose or impose a specific customer employee-count segment as a prerequisite for the initial product architecture. Build a common, scalable, configurable system able to support different-size organizations in principle, using isolated tenants, suitable permission models and capacity that can be expanded. Enterprise-specific scale, procurement requirements, advanced compliance or integrations may require later work; avoid implying that every enterprise need must be met at launch.
+**When to revisit:** Discuss company size only if a concrete engineering or product requirement demands a decision now, and explain the technical consequence. The withdrawn Q25 was a go-to-market question rather than a necessary build decision.
+
 ## Stage status
 - Stage 1 (full product specification): In progress.
 - MVP feature selection: Not yet finalized. Do not treat the complete long-term vision as an MVP requirement.
