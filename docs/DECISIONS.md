@@ -200,6 +200,13 @@ This file records decisions made by the founders during product discovery and de
 **Rationale:** Financial consequences require relevant baseline metrics, costs, margins, attributable impacts and credible improvement assumptions, which may be absent, unreliable or too sensitive for clients to share.
 **Not decided:** Which outcome calculations ship in MVP, which financial fields can be accepted, advanced forecasting roadmap or paid packaging.
 
+## D-027 — External market enrichment deferred; premium packaging hypothesis
+**Status:** Agreed product sequencing (November 2026); premium pricing/packaging remains a hypothesis, not finalized.
+**Decision:** Begin with a strong core product analyzing each customer's own authorized commercial information and connecting relevant internal marketing, sales, business development and retention intelligence. Targeted external research/enrichment may later supplement particular internal findings (e.g. competitor announcements or market changes) only when directly relevant to existing commercial optimization. Do not make comprehensive market intelligence, competitor surveillance or independent market research part of the initial product.
+**Packaging hypothesis:** The later targeted external-enrichment capability is a plausible premium feature, potentially bundled with advanced intelligence capabilities or offered as an add-on. Do not assume every advanced capability needs its own tier; decide based on tested customer value, willingness to pay, variable provider/model costs and usage patterns.
+**Guardrails:** Keep the core product independently valuable. Externally sourced facts require relevance/source checks, proper licensing and protected handling of confidential company data; external context must not be treated as proof of causation. Consider quotas and cost controls.
+**Not decided:** Provider/API, exact trigger conditions, launch timing, tier names, pricing, bundling, included usage or whether external research proves economically viable.
+
 ## Stage status
 - Stage 1 (full product specification): In progress.
 - MVP feature selection: Not yet finalized. Do not treat the complete long-term vision as an MVP requirement.
